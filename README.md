@@ -1,6 +1,6 @@
 # Felipe Faraone — Product Portfolio
 
-**Senior Product Manager · AI Agents, Regulated Workflows, Enterprise B2B · Sydney, Australia**
+**Product Manager · AI Agents, Regulated Workflows, Enterprise B2B · Sydney, Australia**
 
 [LinkedIn](https://www.linkedin.com/in/felipefaraone) · felipefaraone@gmail.com · [felipefaraone.com](https://felipefaraone.com)
 
