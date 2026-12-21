@@ -14,7 +14,7 @@ I work at the intersection of technical systems and product strategy. The projec
 
 ## ClickPoint Software — Enterprise B2B SaaS
 
-Sole PM across two products (LeadExec, SalesExec) serving Fortune 500 clients in regulated industries. Full product autonomy: strategy, roadmap, discovery, delivery, data, and client-facing technical communication. Team of 2 engineers (the lead engineer and the engineer), 1 designer, 1 project manager.
+Sole PM across two products (LeadExec, SalesExec) serving Fortune 500 clients in regulated industries. Full product autonomy: strategy, roadmap, discovery, delivery, data, and client-facing technical communication. Team of 2 engineers and a project manager. I cover product, design and front end prototyping.
 
 | # | Project | Domain | Status | Key Result |
 |---|---------|--------|--------|------------|
@@ -39,7 +39,7 @@ Sole PM across two products (LeadExec, SalesExec) serving Fortune 500 clients in
 
 ## Brasil Paralelo — B2C Subscription Streaming Platform
 
-Sole PM across a 60+ engineer organisation during a period of high growth (250k to 500k+ subscribers). Introduced Shape Up as the product development methodology, taking the team from ad-hoc roadmaps to structured 6-week cycles. Deployment frequency increased 6x.
+First PM at Brasil Paralelo. Built the product function and led 3 PMs across a 60+ engineer organisation while we grew from 250k to 500k+ subscribers. Introduced Shape Up as the product development methodology, taking the team from ad-hoc roadmaps to structured 6-week cycles. Deployment frequency increased 6x.
 
 | # | Project | Domain | Status | Key Result |
 |---|---------|--------|--------|------------|
@@ -79,7 +79,7 @@ The format difference is intentional. Different companies, different methodologi
 
 ## About Me
 
-12+ years in product management across enterprise B2B SaaS, B2C subscription platforms, and regulated telecommunications. Currently Senior PM at ClickPoint Software (US, remote), previously at Brasil Paralelo (Brazil) and TIM Mobile (7 years, 60M+ subscribers, LGPD/GDPR compliance, Data Warehouse modernisation, ML-driven churn models).
+12+ years in tech across enterprise B2B SaaS, B2C subscriptions and telecom, about 7 of them in product roles. Currently Senior PM at ClickPoint Software, a US company, working remotely from Sydney; previously at Brasil Paralelo (Brazil) and TIM Mobile (7 years, 60M+ subscribers, LGPD/GDPR compliance, Data Warehouse modernisation, ML-driven churn models).
 
 Based in Sydney, Australia. Full working rights.
 
