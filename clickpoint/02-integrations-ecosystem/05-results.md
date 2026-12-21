@@ -59,16 +59,16 @@ If any step rejects and "skip remaining" is enabled, downstream calls are bypass
 
 ### Enterprise Customer Unblocked
 
-**Customer:** AHS (Fortune 500 insurance company)
+**Customer:** A large US home warranty company
 
-**The problem:** AHS needed real-time TCPA compliance validation before lead delivery. Without it, they couldn't accept the lead product; with it, they could expand their contract.
+**The problem:** The home warranty company needed real-time TCPA compliance validation before lead delivery. Without it, they couldn't accept the lead product; with it, they could expand their contract.
 
 **How we unblocked them:**
-- **Jan 2024:** PureCallerID shipped (feature-flagged to AHS only)
+- **Jan 2024:** PureCallerID shipped (feature-flagged to the home warranty company only)
 - **Jun–Aug 2024:** DNC.com and IPQS added to their validation chain
 - **Sep 2024:** TrustedForm for consent validation
 
-**Outcome:** AHS compliance requirements met. Contract expansion enabled. Risk of churn eliminated.
+**Outcome:** The home warranty company's compliance requirements met. Contract expansion enabled. Risk of churn eliminated.
 
 **Strategic value:** This customer outcome drove product development rhythm. When a Fortune 500 customer can't close a deal without you, it focuses the entire team on shipping.
 
@@ -95,7 +95,7 @@ Lead Type-level integration inheritance — the ability to configure integration
 | Metric | Outcome |
 |--------|---------|
 | Compliance integrations shipped | 6 |
-| Enterprise customers unblocked | 1 (AHS) |
+| Enterprise customers unblocked | 1 (home warranty company) |
 | Campaigns per customer benefiting from inheritance | 100–500+ (for large clients) |
 | Configuration time reduction per integration | ~95% (for enterprises with 100+ campaigns) |
 | Regulatory risk reduction | Significant (TCPA compliance checklist automated) |
@@ -119,7 +119,7 @@ By establishing Lead Type as the configuration locus, every new integration buil
 
 ### 4. De-Risked the Enterprise Relationship
 
-AHS was a strategic customer. Getting compliance capabilities to them months earlier than we would have under a sequential approach (page redesign → then integrations) kept the relationship healthy and enabled contract expansion.
+The home warranty company was a strategic customer. Getting compliance capabilities to them months earlier than we would have under a sequential approach (page redesign → then integrations) kept the relationship healthy and enabled contract expansion.
 
 ---
 
