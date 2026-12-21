@@ -30,7 +30,7 @@ Validations would primarily occur during the Post phase. Reasoning:
 - Client flexibility to choose between speed (parallel) and cost savings (sequential)
 
 ### First integrations shipped
-PureCallerID was first — driven by the insurance client's enterprise compliance needs. Followed by Trestle. Both built on the same pattern: API discovery, field mapping configuration, criteria builder, sequential processing support. This pattern became the template for all subsequent integrations.
+PureCallerID was first — driven by the home warranty company's enterprise compliance needs. Followed by Trestle. Both built on the same pattern: API discovery, field mapping configuration, criteria builder, sequential processing support. This pattern became the template for all subsequent integrations.
 
 ---
 

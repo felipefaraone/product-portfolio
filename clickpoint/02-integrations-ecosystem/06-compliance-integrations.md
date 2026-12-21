@@ -12,15 +12,15 @@ This document serves as technical depth for understanding each integration's rol
 
 **What it does:** Validates phone numbers via the Aegis API Single Lead Loading endpoint. Returns status (Accepted/Rejected), reason (INACTIVE, INVALID, DNC, TCPA_FLAG, SUPPRESSED), and message.
 
-**Why it matters:** First integration shipped, driven by a Fortune 500 insurance client's requirement for real-time phone verification before lead delivery. Flags inactive numbers, DNC-listed numbers, and known TCPA litigation risks.
+**Why it matters:** First integration shipped, driven by a large US home warranty company's requirement for real-time phone verification before lead delivery. Flags inactive numbers, DNC-listed numbers, and known TCPA litigation risks.
 
 **Key details:**
 - Trigger: HTTP POST during lead processing when enabled at campaign level
 - Fields mapped: phone, zip, first name, last name, address
 - Credentials: campaignId, listName, API token per client
-- Future fields requested by the insurance client: activity_score, knownLitigatorCheck, carrier
+- Future fields requested by the home warranty company: activity_score, knownLitigatorCheck, carrier
 
-**Origin:** The insurance client's requirement. Normally billable scope, provided as courtesy given partnership value. Became the template for all subsequent integrations.
+**Origin:** The home warranty company's requirement. Normally billable scope, provided as courtesy given partnership value. Became the template for all subsequent integrations.
 
 ---
 
