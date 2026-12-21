@@ -24,7 +24,7 @@ There was no mechanism to process integrations in a sequential, configurable ord
 
 Three converging pressures created urgency:
 
-**TCPA litigation exposure:** Regulatory risk was rising. Enterprise clients (particularly AHS, a Fortune 500 insurance company) were increasingly stringent about compliance proof before accepting lead delivery.
+**TCPA litigation exposure:** Regulatory risk was rising. Enterprise clients (particularly a Fortune 500 insurance company) were increasingly stringent about compliance proof before accepting lead delivery.
 
 **Customer pain at scale:** As customers added more campaigns to their LeadExec fleets, the configuration burden became unbearable. A customer managing dozens of campaigns was productive; a customer managing hundreds was paralysed by repetition.
 
@@ -32,7 +32,7 @@ Three converging pressures created urgency:
 
 ## Who Was Affected
 
-**Enterprise clients:** Particularly AHS, which had specific compliance requirements and the sophistication to demand better infrastructure. Other insurance, home services, and finance clients all faced the same TCPA exposure.
+**Enterprise clients:** Particularly a Fortune 500 insurance client, which had specific compliance requirements and the sophistication to demand better infrastructure. Other insurance, home services, and finance clients all faced the same TCPA exposure.
 
 **The platform:** Reputation risk. When clients couldn't configure compliance checks easily, LeadExec bore some of the blame when bad leads were delivered to downstream partners.
 

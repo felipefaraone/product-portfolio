@@ -16,7 +16,7 @@ A full redesign of the integrations system. I shipped six compliance integration
 - 6 compliance integrations shipped (PureCallerID, TrustedForm, Trestle, DNC.com, IPQS, Abstract API)
 - Rules engine delivered — clients configure validation once, and it applies across all campaigns automatically
 - Competitive differentiation: no competitor offers this level of centralised compliance management
-- AHS (Fortune 500) unblocked on compliance requirements
+- A Fortune 500 insurance client unblocked on compliance requirements
 
 ---
 

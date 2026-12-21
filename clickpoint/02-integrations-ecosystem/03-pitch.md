@@ -42,7 +42,7 @@ Integrations execute in a user-defined order during the Post phase. Each step in
 
 Six integrations, each addressing a specific compliance or quality signal:
 
-- **PureCallerID** — Phone validation via Aegis API. Validates phone numbers and flags compliance risks (inactive, DNC, TCPA litigation). Driven by AHS enterprise requirements.
+- **PureCallerID** — Phone validation via Aegis API. Validates phone numbers and flags compliance risks (inactive, DNC, TCPA litigation). Driven by the insurance client's enterprise requirements.
 - **TrustedForm** — Consent certificate validation. Verifies that leads have valid consent certificates, critical for TCPA compliance in regulated verticals.
 - **Trestle** — Real Contact API. Validates phone numbers, email addresses, and physical addresses against authoritative data sources.
 - **DNC.com** — Do Not Call registry scrubbing plus Litigator Scrub. Detects potential TCPA litigants and ensures DNC compliance before lead delivery.

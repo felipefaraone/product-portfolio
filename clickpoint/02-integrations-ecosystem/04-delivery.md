@@ -4,7 +4,7 @@
 
 This document covers the execution story: how we shipped six compliance integrations in parallel with a complete platform redesign, resolved the Lead Type inheritance decision, and managed the tension between speed and architecture.
 
-The program spanned ~12 months (Jan–Dec 2024) and involved coordinating multiple workstreams: individual integration development, page redesign architecture, Lead Type inheritance implementation, and enterprise customer unblocking (AHS).
+The program spanned ~12 months (Jan–Dec 2024) and involved coordinating multiple workstreams: individual integration development, page redesign architecture, Lead Type inheritance implementation, and enterprise customer unblocking (the insurance client).
 
 ---
 
@@ -49,11 +49,11 @@ The program spanned ~12 months (Jan–Dec 2024) and involved coordinating multip
 
 **The decision:** Rather than wait for the page redesign to be complete before shipping integrations, the lead engineer built and released integrations behind feature flags using the existing (imperfect) UI, while the page revamp progressed in parallel.
 
-**Why it mattered:** Enterprise clients (especially AHS) got compliance capabilities months earlier than they would have under a sequential approach. This kept the relationship with AHS healthy and prevented potential churn.
+**Why it mattered:** Enterprise clients (especially the insurance client) got compliance capabilities months earlier than they would have under a sequential approach. This kept the relationship with the insurance client healthy and prevented potential churn.
 
 **The tradeoff:** Some early integrations launched with UI that was later replaced. This required some rework of UI flows during the merge.
 
-**Execution:** Feature flags allowed us to ship integrations to specific customers (like AHS) without exposing incomplete UI to the broader user base.
+**Execution:** Feature flags allowed us to ship integrations to specific customers (like the insurance client) without exposing incomplete UI to the broader user base.
 
 ---
 
@@ -71,7 +71,7 @@ The program spanned ~12 months (Jan–Dec 2024) and involved coordinating multip
 5. Feature flag rollout
 
 **Integrations shipped:**
-- PureCallerID (Jan, AHS enterprise requirement)
+- PureCallerID (Jan, the insurance client's requirement)
 - Trestle (Mar)
 - DNC.com (Jun)
 - IPQS (Aug)
@@ -81,7 +81,7 @@ The program spanned ~12 months (Jan–Dec 2024) and involved coordinating multip
 **Key insight:** By standardising the delivery process, each successive integration shipped faster than the previous. We learned what questions to ask, how to structure API discovery, and how to prepare Customer Success. By integration #5, we had a scalable machine.
 
 **Stakeholder context:** Each integration had its own business driver:
-- PureCallerID: AHS compliance requirements
+- PureCallerID: the insurance client's compliance requirements
 - DNC.com: TCPA litigation risk mitigation
 - IPQS: Fraud scoring capability gap
 - Others: General compliance platform completeness
@@ -128,17 +128,17 @@ This prevented integration work from being invalidated by page architecture chan
 
 ---
 
-## Enterprise Customer Unblocking (AHS)
+## Enterprise Customer Unblocking (Fortune 500 insurance client)
 
-**The situation:** AHS, a Fortune 500 insurance company, had compliance requirements that LeadExec couldn't meet. Specifically, they needed real-time phone validation and TCPA risk detection.
+**The situation:** A Fortune 500 insurance client had compliance requirements that LeadExec couldn't meet. Specifically, they needed real-time phone validation and TCPA risk detection.
 
 **How we unblocked them:**
-1. **Jan 2024:** PureCallerID built and feature-flagged to AHS only
-2. **Feb 2024:** AHS began using PureCallerID in production, validating phone numbers in real-time
+1. **Jan 2024:** PureCallerID built and feature-flagged to the insurance client only
+2. **Feb 2024:** The insurance client began using PureCallerID in production, validating phone numbers in real-time
 3. **Jun–Aug 2024:** Added DNC.com and IPQS to their validation chain
 4. **Sep 2024:** TrustedForm added for consent validation
 
-**Impact:** By the end of 2024, AHS had a complete compliance stack. This prevented potential contract churn and enabled expansion conversations about additional validation requirements.
+**Impact:** By the end of 2024, the insurance client had a complete compliance stack. This prevented potential contract churn and enabled expansion conversations about additional validation requirements.
 
 **Key learning:** Shipping early (even behind feature flags with imperfect UI) kept the relationship moving forward and de-risked the larger architecture work.
 
@@ -186,9 +186,9 @@ Example: Lead Type rule says "if fraud score above 85, reject." Campaign rule sa
 - **Monthly stakeholder reviews** with leadership (CEO, project manager, company president) to review progress and surface competitive or customer context changes
 
 ### Managing Tension
-The biggest tension was between **shipping fast** (getting integrations to AHS) and **building right** (creating a clean inheritance architecture that would scale).
+The biggest tension was between **shipping fast** (getting integrations to the insurance client) and **building right** (creating a clean inheritance architecture that would scale).
 
-Solution: **Feature flags.** This let us ship fast (early integrations to AHS behind flags) while building right (page redesign and inheritance model in parallel). When they merged, enterprise customers had months of early access, and we had a mature architecture.
+Solution: **Feature flags.** This let us ship fast (early integrations to the insurance client behind flags) while building right (page redesign and inheritance model in parallel). When they merged, enterprise customers had months of early access, and we had a mature architecture.
 
 ---
 
@@ -196,11 +196,11 @@ Solution: **Feature flags.** This let us ship fast (early integrations to AHS be
 
 **1. Standardising delivery process is a force multiplier.** By integration #3, we had a reusable pattern (discovery → pitch → build → rollout → CS guide → pricing). This made integration #6 faster than integration #1.
 
-**2. Ship early, iterate late.** Feature flags allowed us to get compliance capabilities to AHS months before the full redesign was complete. This kept relationships healthy and gave us real customer feedback to inform the architecture.
+**2. Ship early, iterate late.** Feature flags allowed us to get compliance capabilities to the insurance client months before the full redesign was complete. This kept relationships healthy and gave us real customer feedback to inform the architecture.
 
 **3. Protect in-flight work.** The decision to rule out Universal Campaign was largely driven by protecting the lead engineer's near-complete integration work. This is a valid and important consideration in architectural decisions.
 
-**4. Inheritance is hard to explain, easy to use.** Once AHS and other customers started using the Lead Type inheritance model, they understood it immediately. But explaining it in meetings was challenging. Mockups and live walkthroughs helped more than written specs.
+**4. Inheritance is hard to explain, easy to use.** Once the insurance client and other customers started using the Lead Type inheritance model, they understood it immediately. But explaining it in meetings was challenging. Mockups and live walkthroughs helped more than written specs.
 
 ---
 

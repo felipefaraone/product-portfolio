@@ -4,7 +4,7 @@
 
 ClickPoint provides LeadExec (lead management) and SalesExec (sales acceleration) platforms to Fortune 500 clients in regulated industries including insurance, finance, and home services.
 
-I am the sole PM across both products. Full autonomy: strategy, roadmap, OKRs, discovery, delivery, Looker dashboards, CS tooling, and weekly technical calls with enterprise clients (AHS, Rentokil, TruGreen). I report directly to the CEO. Team: 2 engineers (the lead engineer as lead architect, the engineer), 1 designer, 1 project manager.
+I am the sole PM across both products. Full autonomy: strategy, roadmap, OKRs, discovery, delivery, Looker dashboards, CS tooling, and weekly technical calls with enterprise clients (insurance, pest control and lawn care companies). I report directly to the CEO. Team: 2 engineers (the lead engineer as lead architect, the engineer), 1 designer, 1 project manager.
 
 ---
 
